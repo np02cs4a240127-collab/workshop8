@@ -1,0 +1,8 @@
+{ 
+    "require": { 
+        "illuminate/view": "^12.45",
+        "illuminate/filesystem": "^12.45",
+        "illuminate/events": "^12.45",
+        "illuminate/container": "^12.45" 
+    } 
+}
